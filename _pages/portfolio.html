@@ -1,14 +1,18 @@
 ---
-layout: archive
-title: "Portfolio"
-permalink: /portfolio/
+layout: single
+title: "Projects"
+permalink: /projects/
 author_profile: true
 ---
 
-{% include base_path %}
+{% capture prose %}
+**Modeling agricultural ecosystems in Sub-Saharan Africa** · 2025 MCM/ICM  
+I worked on a model of interactions among species in agricultural ecosystems. We used IFPRI data, simulated scenarios with a system of differential equations, and examined how sensitive the results were to our assumptions.
 
+**Missing Poster** · Game design  
+I helped design a single-player mystery in which players follow clues across simulated WeChat conversations, personal profiles, and websites. Players piece together the characters’ histories and leave a question for the next player.
+**Generating Pokémon fusions with a convolutional VAE** · Machine learning  
+I trained a convolutional variational autoencoder on Pokémon fusion images and used a linear probe to examine the type information captured in its latent representations.
 
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
-{% endfor %}
-
+{% endcapture %}
+{{ prose | markdownify }}
