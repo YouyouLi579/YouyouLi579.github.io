@@ -1,16 +1,33 @@
 ---
-layout: archive
-title: "Talks and presentations"
-permalink: /talks/
+layout: single
+title: "Research"
+permalink: /research/
 author_profile: true
 ---
 
-{% if site.talkmap_link == true %}
+{% capture prose %}
+## How do companies describe their use of AI?
 
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
+*Advanced capstone · September 2026–present · Advisor: Prof. Zixi Chen*
 
-{% endif %}
+A company can mention AI in a disclosure long before it uses AI in its operations. I designed an AI Deployment Maturity codebook to identify firm-specific evidence and distinguish strategic plans, pilots, and operational deployments.
 
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
-{% endfor %}
+I used GPT-6 Luna and DeepSeek to code 6,875 candidate passages in 11 batches. Both models assigned a maturity stage to 3,007 passages. Within that subset, they chose the same stage 86.6% of the time (Cohen’s κ = 0.738). This measures agreement between the models.
+
+## Detecting misogyny in Chinese-language memes
+
+*ACM ICMI Grand Challenge · February–October 2026 · Co-first author*
+
+A meme’s caption and image can change how a reader interprets each one. I fine-tuned Chinese CLIP to classify them together, combining L2-normalized image and text features with a dropout classification head and weighted cross-entropy. Baseline comparisons, ablations, and error analysis helped us examine how much each modality contributed.
+
+Our team placed **first among six valid teams** in the Chinese-language track, with **0.9443 macro-F1** and **95.29% accuracy** on the official test set. [Publication details]({{ '/publications/' | relative_url }})
+
+## Recognizing suicide risk in online posts
+
+*NYU Shanghai DURF · June–August 2025 · Advisor: Prof. Katie Aafjes-van Doorn*
+
+I fine-tuned MentalBERT on approximately 600 Reddit posts grouped into three risk levels using the Columbia Suicide Severity Rating Scale. I rebalanced low- and medium-risk examples, used weighted cross-entropy, and selectively froze model layers.
+
+The model achieved 75.0% validation accuracy and 0.746 macro-F1. I reviewed 15 misclassified high-risk posts and proposed human review as a safeguard for model-assisted crisis intervention.
+{% endcapture %}
+{{ prose | markdownify }}
