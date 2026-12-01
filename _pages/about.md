@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I’m Qinyue (Yoyo) Li, a data science undergraduate at NYU Shanghai. I study how machine learning interprets language in context, from a caption paired with an image to a company’s description of its AI plans. My industry experience has also shaped the questions I ask about how people use these systems in their work.
+Hi, I’m Qinyue (Yoyo) Li! I’m a senior studying Data Science. I’m curious about how people and AI can work better together, especially when context is easy to miss. I’d love to work in applied AI research, building tools that help people make decisions and recognize when a model might be getting something wrong. Outside of research, I love musicals, and my recent favourite is *RENT*. I also share my home with two cats, Lulu and Bibi!
 
 ## Current research
 
