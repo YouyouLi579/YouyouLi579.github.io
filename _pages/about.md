@@ -20,9 +20,4 @@ At the 2026 ACM ICMI Grand Challenge, our Chinese CLIP model ranked first in the
 
 ## Education
 
-**NYU Shanghai** · B.S. in Data Science · Expected May 2027  
-GPA 3.86/4.00 · Dean’s List, 2023–2025  
-Selected coursework (A in each): Machine Learning, Linear Algebra, Probability and Statistics, and Econometrics.
-
-**New York University** · Study Away, New York · September 2025–May 2026  
-Selected coursework (A in each): Causal Inference, Programming Tools for the Data Scientist, Decision Models and Analytics, and Basic Algorithms.
+**NYU Shanghai** · B.S. in Data Science · Expected May 2027

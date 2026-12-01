@@ -36,3 +36,24 @@
     "layout/archive",
     "layout/sidebar"
 ;
+.employment-entry, .echo-project {
+  display: grid;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2rem);
+  padding: 1rem 0;
+}
+
+.employment-entry {
+  grid-template-columns: minmax(0, 1fr) clamp(4rem, 12vw, 6rem);
+}
+
+.employment-entry h2, .echo-project h2 { margin-top: 0; }
+.employment-entry p { margin-bottom: 0; }
+.employment-logo { width: 100%; height: 5rem; object-fit: contain; }
+
+.echo-project { grid-template-columns: minmax(0, 1fr) minmax(0, 46%); }
+.echo-project img { display: block; width: 100%; height: auto; }
+
+@media (max-width: 38rem) {
+  .echo-project { grid-template-columns: 1fr; }
+}

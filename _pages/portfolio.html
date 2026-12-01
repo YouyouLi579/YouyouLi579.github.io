@@ -5,14 +5,11 @@ permalink: /projects/
 author_profile: true
 ---
 
-{% capture prose %}
-**Modeling agricultural ecosystems in Sub-Saharan Africa** · 2025 MCM/ICM  
-I worked on a model of interactions among species in agricultural ecosystems. We used IFPRI data, simulated scenarios with a system of differential equations, and examined how sensitive the results were to our assumptions.
-
-**Missing Poster** · Game design  
-I helped design a single-player mystery in which players follow clues across simulated WeChat conversations, personal profiles, and websites. Players piece together the characters’ histories and leave a question for the next player.
-**Generating Pokémon fusions with a convolutional VAE** · Machine learning  
-I trained a convolutional variational autoencoder on Pokémon fusion images and used a linear probe to examine the type information captured in its latent representations.
-
-{% endcapture %}
-{{ prose | markdownify }}
+<section class="echo-project">
+  <div>
+    <h2>Echo · Game Design</h2>
+    <p>You find an old phone in the NYU Shanghai library. Its messages, photos, and voicemails hold clues to a friendship from 2006. With credit for one call, whom will you dial?</p>
+    <a href="https://youyouli579.github.io/echo-game/">Play Echo</a>
+  </div>
+  <a href="https://youyouli579.github.io/echo-game/"><img src="{{ '/images/echo.webp' | relative_url }}" alt="Play Echo, a mystery told through a vintage phone and a computer terminal" width="2048" height="1129"></a>
+</section>
