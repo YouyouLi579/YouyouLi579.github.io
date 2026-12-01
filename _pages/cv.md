@@ -1,64 +1,39 @@
 ---
-layout: archive
-title: "CV"
+layout: single
+title: "Curriculum vitae"
 permalink: /cv/
 author_profile: true
-redirect_from:
-  - /resume
+redirect_from: /resume
 ---
 
-{% include base_path %}
+## Education
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+**NYU Shanghai** · B.S. in Data Science · Expected May 2027  
+GPA 3.86/4.00 · Dean’s List, 2023–2025  
+Selected coursework (A in each): Machine Learning, Linear Algebra, Probability and Statistics, and Econometrics.
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+**New York University** · Study Away, New York · September 2025–May 2026  
+Selected coursework (A in each): Causal Inference, Programming Tools for the Data Scientist, Decision Models and Analytics, and Basic Algorithms.
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+## Research experience
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+- **AI Deployment Maturity in Corporate Disclosures** · Undergraduate researcher, September 2026–present. Designed the maturity codebook and assessed inter-model agreement across disclosure passages.
+- **Culture-Specific Misogynistic Meme Detection** · Co-first author, February–October 2026. Fine-tuned Chinese CLIP and ranked first in the Chinese-language track.
+- **Ethical Alignment of LLMs for Crisis Intervention** · DURF undergraduate researcher, June–August 2025. Evaluated MentalBERT and reviewed high-risk classification errors.
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+## Publication
+
+**CtrlYoMel@CC-MMD 2026: A Chinese CLIP-Based Multimodal Framework for Misogynistic Meme Detection**
+
+Meilin Wu\* and **Qinyue Li**\* · \*Equal contribution  
+*Proceedings of the International Conference on Multimodal Interaction (ICMI ’26)* · ACM · Naples, Italy · October 5–9, 2026 · 5 pages
+
+## Professional experience
+
+- **Sinolink Securities** · Data Engineering Intern, May–October 2026. Connected equity and fund tools to financial databases and built a research assistant for 700+ industry reports.
+- **Subway China** · Finance Intern, June–August 2025. Reconciled transactions and maintained structured lease and expense records.
+
+## Skills and languages
+
+**Technical:** Python, SQL, Spark, PyTorch, NumPy, pandas, Git, LaTeX.  
+**Languages:** Mandarin (native), English (TOEFL 5.5). **GRE:** 333.
