@@ -90,7 +90,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : og-image.png   # Social media default site image (lives in /images/)
+og_image:
 og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
@@ -110,14 +110,20 @@ analytics:
 # Reading Files
 include:
   - .htaccess
-  - _pages/about.md
-  - _pages/talks.html
-  - _pages/publications.html
-  - _pages/teaching.html
-  - _pages/portfolio.html
-  - _pages/cv.md
+  - _pages
   - files
 exclude:
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/sitemap.md
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/terms.md
+  - _pages/year-archive.html
   - _posts
   - _publications
   - _talks
