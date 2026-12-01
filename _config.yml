@@ -15,8 +15,8 @@ name: &name "Qinyue Li"
 description: &description "Research and experience in data science at NYU Shanghai."
 url: "https://youyouli579.github.io"
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
-baseurl: "/qinyueli.github.io"
-repository: "YouyouLi579/qinyueli.github.io"
+baseurl: ""
+repository: "YouyouLi579/YouyouLi579.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
