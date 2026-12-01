@@ -1,12 +1,23 @@
 ---
-layout: archive
-title: "Teaching"
-permalink: /teaching/
+layout: single
+title: "Experience"
+permalink: /experience/
 author_profile: true
 ---
 
-{% include base_path %}
+{% capture prose %}
+## Sinolink Securities
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+*Data Engineering Intern · Shanghai · May–October 2026*
+
+I connected financial databases to internal equity and fund research tools using the Model Context Protocol (MCP). Automating market-data retrieval and analysis reduced ad hoc data requests by 40%.
+
+I also built an AI research assistant for analysts working across different investment horizons. Its ETL pipeline connected an internal knowledge base of more than 700 industry reports to a retrieval tool that generated over 20 time-horizon-specific summaries.
+
+## Subway China
+
+*Finance Intern · Shanghai · June–August 2025*
+
+I reconciled invoices against transaction records and investigated discrepancies for financial reporting. I also consolidated lease contracts and expense records into a structured database so the finance team could track expenses and reconcile entries.
+{% endcapture %}
+{{ prose | markdownify }}
